@@ -9,9 +9,9 @@ across these "sealed worlds", the benchmark tests the accuracy and robustness of
 
 ## Paper
 
-*HEP-Ex-Bench: Evaluating Agentic Performance in Physics Analyses with Sealed Worlds*  
+*HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds*  
 A. Novák, Y. Zhao, D. Garcia, E. A. Moreno, J. Krupa, V. Bresó-Pla, S. Bright-Thonney, L. Heinrich, M. Kagan, P. Harris  
-arXiv: to appear
+[arXiv:2611.28194](https://arxiv.org/abs/2611.28194)
 
 ## Website
 
